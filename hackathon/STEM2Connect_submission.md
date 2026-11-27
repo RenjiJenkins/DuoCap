@@ -5,7 +5,7 @@ https://stem2connect-online-hackathon.devpost.com/
 
 Checklist (from the official rules):
 
-- [ ] Public GitHub repository with source code + README (what it does, how to run it, which AI tools were used). The README in this repo already covers all three.
+- [x] Public GitHub repository with source code + README (what it does, how to run it, which AI tools were used): https://github.com/RenjiJenkins/DuoCap
 - [ ] Demo video, **6 minutes or less**, on YouTube or Vimeo (public or unlisted), showing the app working, not just slides. A script is in [`demo_video_script.md`](demo_video_script.md).
 - [ ] Devpost project form: problem, how it solves it, how AI was used, what you learned, what's next. Text is drafted below.
 - [ ] Track: **Education** (put it in the additional-details question or the description).
@@ -170,5 +170,5 @@ AudioRecord, MediaStore) · AndroidX · Material Components · Gradle · Claude 
 
 ## Links
 
-- GitHub: ✏️ YOU: paste the public repo URL
+- GitHub: https://github.com/RenjiJenkins/DuoCap
 - Demo video: ✏️ YOU: paste the YouTube/Vimeo URL
